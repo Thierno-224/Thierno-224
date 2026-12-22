@@ -1,6 +1,6 @@
 # Thierno Mawiatou Bah
 
-**Développeur full-stack Java / Angular** ·
+**Développeur full-stack Java / Angular**
 
 Je développe des API REST avec Spring Boot et des interfaces Angular. J’aime suivre une fonctionnalité de bout en bout, de la règle métier aux tests automatisés et à la livraison avec GitHub Actions et Docker.
 
